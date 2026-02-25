@@ -1,18 +1,18 @@
 # Climate Change Comparison: FAOSTAT vs Environment Data
 
-> A data validation and trend analysis project comparing global temperature change across two independent datasets — FAOSTAT (UN FAO) and global climate anomaly records — to assess consistency, identify divergences, and extract reliable climate insights.
+> A data validation and trend analysis project comparing global temperature change across two independent datasets — FAOSTAT (UN FAO) and global climate anomaly records to assess consistency, identify divergences, and extract reliable climate insights.
 
 [![Python](https://img.shields.io/badge/Python-3.10-blue?logo=python)](https://www.python.org/)
 [![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-orange?logo=jupyter)](https://jupyter.org/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
 
 ---
 
 ## The Problem
 
-Climate data used in policy and programme decisions often comes from multiple sources — and those sources don't always agree. Organisations relying on a single dataset risk making decisions based on incomplete or unvalidated evidence.
+Climate data used in policy and programme decisions often comes from multiple sources, and those sources don't always agree. Organisations relying on a single dataset risk making decisions based on incomplete or unvalidated evidence.
 
-This project asks a practical question: **do FAOSTAT and global environment datasets tell the same story about temperature change?** If they diverge, where and why — and which patterns hold up across both sources?
+This project asks a practical question: **Do FAOSTAT and global environment datasets tell the same story about temperature change?** If they diverge, where and why, and which patterns hold up across both sources?
 
 ---
 
@@ -29,10 +29,10 @@ This project asks a practical question: **do FAOSTAT and global environment data
 
 Working with two independent climate datasets introduced several analytical challenges:
 
-- **Different temporal resolutions** — FAOSTAT reports annual temperature anomalies while the environment dataset uses monthly readings, requiring aggregation and alignment before comparison
-- **Inconsistent country identifiers** — FAOSTAT uses country names while the environment dataset uses ISO codes, requiring a mapping layer to merge correctly
-- **Missing and incomplete records** — certain country-year combinations were absent in one dataset but present in the other, requiring explicit handling rather than silent dropping
-- **Baseline differences** — the two datasets use different reference periods for calculating temperature anomalies, making direct comparison non-trivial
+- **Different temporal resolutions** - FAOSTAT reports annual temperature anomalies while the environment dataset uses monthly readings, requiring aggregation and alignment before comparison
+- **Inconsistent country identifiers** - FAOSTAT uses country names while the environment dataset uses ISO codes, requiring a mapping layer to merge correctly
+- **Missing and incomplete records** - certain country-year combinations were absent in one dataset but present in the other, requiring explicit handling rather than silent dropping
+- **Baseline differences** - the two datasets use different reference periods for calculating temperature anomalies, making direct comparison non-trivial
 
 Each challenge was addressed explicitly in the analysis pipeline rather than worked around, ensuring the findings are reproducible and auditable.
 
@@ -68,20 +68,20 @@ CLIMATE_CHANGE_COMPARISON/
 ```
 
 ### Analysis Steps:
-1. **Data ingestion & audit** — loaded both sources, profiled structure, identified gaps and inconsistencies
-2. **Cleaning & standardization** — aligned temporal resolution, standardized country identifiers, handled missing values explicitly
-3. **Cross-source validation** — compared temperature anomaly trends across both datasets at global and country level
-4. **Trend analysis** — identified long-term warming patterns, seasonal variation, and regional outliers
-5. **Visualization** — produced reproducible charts documenting findings clearly for both technical and non-technical audiences
+1. **Data ingestion & audit** - loaded both sources, profiled structure, identified gaps and inconsistencies
+2. **Cleaning & standardization** - aligned temporal resolution, standardized country identifiers, handled missing values explicitly
+3. **Cross-source validation** - compared temperature anomaly trends across both datasets at the global and country level
+4. **Trend analysis** - identified long-term warming patterns, seasonal variation, and regional outliers
+5. **Visualization** - produced reproducible charts documenting findings clearly for both technical and non-technical audiences
 
 ---
 
 ## Key Findings
 
 - Both datasets confirm a **consistent long-term warming trend** globally, validating their use for policy-level reporting despite methodological differences
-- **Divergences exist at country level** — particularly for data-sparse regions in Central Africa, where FAOSTAT and environment records show notable differences, likely driven by station coverage gaps
+- **Divergences exist at the country level** - particularly for data-sparse regions in Central Africa, where FAOSTAT and environment records show notable differences, likely driven by station coverage gaps
 - **Kenya** shows strong agreement between both sources, with a clear upward temperature trend from the 1960s, accelerating post-2000
-- Seasonal patterns reveal that warming is **not uniform across months** — certain quarters show higher anomalies, which has implications for agricultural and climate adaptation planning
+- Seasonal patterns reveal that warming is **not uniform across months** - certain quarters show higher anomalies, which have implications for agricultural and climate adaptation planning
 
 ---
 
@@ -102,7 +102,7 @@ CLIMATE_CHANGE_COMPARISON/
 git clone https://github.com/TeresiahNjoroge/climate-change-comparison.git
 cd climate-change-comparison
 
-# Create and activate virtual environment
+# Create and activate a virtual environment
 python -m venv venv
 source venv/bin/activate  # Windows: venv\Scripts\activate
 
@@ -119,13 +119,13 @@ pip install -r requirements.txt
 
 ## Why This Project Matters
 
-Climate data validation is a foundational skill in development and sustainability work. Organisations like the African Union, World Bank, and UNEP rely on multi-source data to track progress against continental frameworks. This project demonstrates the ability to work critically with real-world datasets — not just technically, but analytically — asking whether the data is trustworthy before drawing conclusions from it.
+Climate data validation is a foundational skill in development and sustainability work. Organisations such as the African Union, World Bank, and UNEP rely on multi-source data to track progress against continental frameworks. 
 
 ---
 
 ## Author
 
-**Teresiah Njoroge** — Data Analyst | Nairobi, Kenya
+**Teresiah Njoroge**  Data Analyst | Nairobi, Kenya
 
 - GitHub: [github.com/TeresiahNjoroge](https://github.com/TeresiahNjoroge)
 - LinkedIn: [linkedin.com/in/teresiah-njoroge](https://linkedin.com/in/teresiah-njoroge)
