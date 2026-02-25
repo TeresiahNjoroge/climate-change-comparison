@@ -1,6 +1,6 @@
 # Climate Change Comparison: FAOSTAT vs Environment Data
 
-> A data validation and trend analysis project comparing global temperature change across two independent datasets — FAOSTAT (UN FAO) and global climate anomaly records to assess consistency, identify divergences, and extract reliable climate insights.
+> A data validation and trend analysis project comparing global temperature change across two independent datasets - FAOSTAT (UN FAO) and global climate anomaly records to assess consistency, identify divergences, and extract reliable climate insights.
 
 [![Python](https://img.shields.io/badge/Python-3.10-blue?logo=python)](https://www.python.org/)
 [![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-orange?logo=jupyter)](https://jupyter.org/)
